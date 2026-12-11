@@ -17,9 +17,9 @@
 [![henry's GitHub PR stats](https://github-readme-stats-fast.vercel.app/api?username=henry5720&show=prs_merged,prs_merged_percentage&show_icons=true)](https://github.com/Pranesh-2005/github-readme-stats-fast)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C047%20hrs%2037%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C054%20hrs%2051%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-831%20hrs%2021%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-841%20hrs%2038%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -39,60 +39,60 @@
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    17 hrs 51 mins      ███████████░░░░░░░░░░░░░░   42.85 % 
-Markdown                 8 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   19.89 % 
-Python                   4 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.26 % 
-Text                     3 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.78 % 
-JSON                     2 hrs 53 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.93 % 
+Other                    16 hrs 34 mins      ██████████░░░░░░░░░░░░░░░   39.34 % 
+Markdown                 9 hrs 41 mins       ██████░░░░░░░░░░░░░░░░░░░   23.01 % 
+Python                   4 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.58 % 
+JSON                     3 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.14 % 
+Text                     2 hrs 53 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.86 % 
 
 🔥 Editors: 
-Claude Code              36 hrs 37 mins      ██████████████████████░░░   87.82 % 
-Opencode Cli             2 hrs 18 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
-Codex Vscode             59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
-OpenCode                 55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
-VS Code                  28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
+Claude Code              34 hrs 37 mins      █████████████████████░░░░   82.15 % 
+Opencode Cli             4 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.70 % 
+OpenCode                 1 hr 31 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.62 % 
+Codex Vscode             59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
+VS Code                  31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
 
 🐱‍💻 Projects: 
-code                     17 hrs 45 mins      ███████████░░░░░░░░░░░░░░   42.57 % 
-RPA-Block-Flow           9 hrs 5 mins        █████░░░░░░░░░░░░░░░░░░░░   21.82 % 
-RPA-Block                4 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
-spc-backend              4 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.19 % 
-teamsync-frontend        2 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
+code                     17 hrs 59 mins      ███████████░░░░░░░░░░░░░░   42.67 % 
+RPA-Block-Flow           12 hrs 20 mins      ███████░░░░░░░░░░░░░░░░░░   29.27 % 
+spc-backend              5 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.13 % 
+teamsync-frontend        2 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
+RPA-Block                1 hr 30 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
 
 💻 Operating System: 
-Linux                    38 hrs 59 mins      ███████████████████████░░   93.52 % 
-WSL                      2 hrs 13 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.35 % 
-Windows                  28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
+Linux                    39 hrs 24 mins      ███████████████████████░░   93.48 % 
+WSL                      2 hrs 13 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 % 
+Windows                  31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 41 hrs 13 mins (98.88%)
+⏱ AI Coding Time: 41 hrs 37 mins (98.77%)
 
-✍️ 11,641 lines written by AI, 1 lines written by hand (99.99% AI-written)
+✍️ 9,832 lines written by AI, 1 lines written by hand (99.99% AI-written)
 
-🔤 32,014,476 Input Tokens, 5,473,402 Output Tokens
+🔤 32,599,370 Input Tokens, 5,450,612 Output Tokens
 
-💵 $618.13 Estimated AI Cost This Week
+💵 $835.56 Estimated AI Cost This Week
 
-🧠 93 AI Sessions, 1114 AI Prompts
+🧠 130 AI Sessions, 1105 AI Prompts
 
-Opus                     11,886 lines        █████████████████████████   99.27 % 
-Opencode-Cli             87 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
+Opus                     9,709 lines         ████████████████████████░   96.68 % 
+Opencode-Cli             333 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.32 % 
 M                        0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-MiMo                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.99% of written lines came from AI
-📄 Detailed Prompter — average 1,459 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
+📄 Detailed Prompter — average 1,482 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
 🚀 High AI Trust — 0.02% of changed lines were hand-edited
 ```
 
 
- Last Updated on 2026-12-10 07:19:42 UTC
+ Last Updated on 2026-12-11 08:52:08 UTC
 <!--END_SECTION:waka-->
 
 ---
