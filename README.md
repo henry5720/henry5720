@@ -10,7 +10,7 @@
 
 ### Spotify Playing 🎧
 
-[![Spotify](https://spotify-recently-played-beta.vercel.app/)](https://open.spotify.com/user/31uznrpamxhroyd2bt7xchxgnhce)
+[![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31uznrpamxhroyd2bt7xchxgnhce)](https://open.spotify.com/user/31uznrpamxhroyd2bt7xchxgnhce)
 
 ---
 
