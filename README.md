@@ -6,8 +6,6 @@
 
 ---
 
-<img align="right" alt="GIF" height="170px" src="https://media.giphy.com/media/J5B1Y8QZnzXXbLQIBu/giphy.gif" />
-
 ### Spotify Playing 🎧
 
 [![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31uznrpamxhroyd2bt7xchxgnhce)](https://open.spotify.com/user/31uznrpamxhroyd2bt7xchxgnhce)
